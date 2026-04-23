@@ -1,0 +1,394 @@
+// Disciplina   : [Linguagem e Lógica de Programação]
+// Professor   : Antonio Carlos Nicolodi 
+// Descrição   : Aqui você descreve o que o programa faz! (função)
+// Autor(a)    : Nome do(a) aluno(a)
+// Data atual  : 22/04/2026
+Var
+// Seção de Declarações das variáveis
+// atividade # 11
+    //a, b, c, delta, x1, x2: real
+// atividade # 12
+//valori, valorf: real
+//velop, velor: inteiro
+//limite: real
+//atividade # 13
+//A, B, C, D: inteiro
+// atividade # 14
+//homem1, homem2, mulher1, mulher2: inteiro
+//h_velho, h_novo: inteiro
+//m_velha, m_nova: inteiro
+//soma, produto: inteiro
+// atividade 15
+dia, mes: inteiro
+
+
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+
+ //exercicio 11
+
+ //escreval("insira o valor de a:")
+   //leia(a)
+
+   //escreval("insira o valor de b:")
+   //leia(b)
+
+   //escreval("insira o valor de c:")
+   //leia(c)
+
+   //delta <- (b * b) - (4 * a * c)
+
+   //escreval("delta: ", delta)
+
+   //se (delta < 0) entao
+      //escreval("nao possui raizes reais")
+
+   //senao
+      //se (delta = 0) entao
+         //x1 <- -b / (2 * a)
+         //escreval("possui uma raiz real: ", x1)
+
+      //senao
+         //x1 <- (-b + raizq(delta)) / (2 * a)
+         //x2 <- (-b - raizq(delta)) / (2 * a)
+         //escreval("possui duas raizes reais:")
+         //escreval("x1 = ", x1)
+         //escreval("x2 = ", x2)
+      //fimse
+   //fimse
+   
+   // exercicio 12
+   
+   //escreval("digite o valor base da multa:")
+   //leia(valori)
+
+   //escreval("digite a velocidade maxima da pista:")
+   //leia(velop)
+
+   //escreval("digite a velocidade registrada:")
+   //leia(velor)
+
+   //limite <- velop * 1.30
+
+   //se (velor <= limite) entao
+      //escreval("nao se aplica")
+
+   //senao
+      //valorf <- valori * 1.50
+      //escreval("R$ ", valorf)
+   //fimse
+   
+   //exercicio 13
+   //escreval ("insira o peso A")
+   //leia(A)
+   //escreval ("insira o peso B")
+   //leia(B)
+   //escreval ("insira o peso C")
+   //leia(C)
+   //escreval ("insira o peso D")
+   //leia(D)
+
+   //se (A = B + C + D) e (B + C = D) e (B = C) entao
+      //escreval("S")
+   //senao
+      //escreval("N")
+   //fimse
+//exercicio 14
+//escreval("digite a idade do primeiro homem:")
+//leia homem1
+//escreval("digite a idade do segundo homem:")
+//leia homem2
+//escreval("digite a idade da primeira mulher:")
+//leia mulher1
+//escreval("digite a idade da segunda mulher:")
+//leia mulher2
+
+   //se (homem1 > homem2) entao
+      //h_velho <- homem1
+      //h_novo <- homem2
+   //senao
+      //h_velho <- homem2
+      //h_novo <- homem1
+   //fimse
+
+   //se (mulher1 > mulher2) entao
+      //m_velha <- mulher1
+      //m_nova <- mulher2
+   //senao
+      //m_velha <- mulher2
+      //m_nova <- mulher1
+   //fimse
+
+   //soma <- h_velho + m_nova
+   //produto <- h_novo * m_velha
+
+   //escreval("soma: ", soma)
+   //escreval("produto: ", produto)
+//exercicio 15
+escreval("digite o dia do seu aniversario:")
+leia(dia)
+
+escreval("digite o mes do seu aniversario (1 a 12):")
+leia(mes)
+se ((mes = 1) e (dia >= 21)) ou ((mes = 2) e (dia <= 19)) entao
+      escreval("aquario")
+
+   senao
+      se ((mes = 2) e (dia >= 20)) ou ((mes = 3) e (dia <= 20)) entao
+         escreval("peixes")
+
+      senao
+         se ((mes = 3) e (dia >= 21)) ou ((mes = 4) e (dia <= 20)) entao
+            escreval("aries")
+
+         senao
+            se ((mes = 4) e (dia >= 21)) ou ((mes = 5) e (dia <= 20)) entao
+               escreval("touro")
+
+            senao
+               se ((mes = 5) e (dia >= 21)) ou ((mes = 6) e (dia <= 20)) entao
+                  escreval("gemeos")
+
+               senao
+                  se ((mes = 6) e (dia >= 21)) ou ((mes = 7) e (dia <= 21)) entao
+                     escreval("cancer")
+
+                  senao
+                     se ((mes = 7) e (dia >= 22)) ou ((mes = 8) e (dia <= 22)) entao
+                        escreval("leao")
+
+                     senao
+                        se ((mes = 8) e (dia >= 23)) ou ((mes = 9) e (dia <= 22)) entao
+                           escreval("virgem")
+
+                        senao
+                           se ((mes = 9) e (dia >= 23)) ou ((mes = 10) e (dia <= 22)) entao
+                              escreval("libra")
+
+                           senao
+                              se ((mes = 10) e (dia >= 23)) ou ((mes = 11) e (dia <= 21)) entao
+                                 escreval("escorpiao")
+
+                              senao
+                                 se ((mes = 11) e (dia >= 22)) ou ((mes = 12) e (dia <= 21)) entao
+                                    escreval("sagitario")
+
+                                 senao
+                                    se ((mes = 12) e (dia >= 22)) ou ((mes = 1) e (dia <= 20)) entao
+                                       escreval("capricornio")
+
+                                    senao
+                                       escreval("data invalida")
+                                    fimse
+                                 fimse
+                              fimse
+                           fimse
+                        fimse
+                     fimse
+                  fimse
+               fimse
+            fimse
+         fimse
+      fimse
+   fimse
+//numero : inteiro
+   //sexo : caractere
+   //altura: real
+   //peso_ideal: real
+   //# exercicio 6
+   //numero1,numero2: real
+   //operacao: caractere
+   // # exercicio 7
+   //numero1, numero2, numero3, par, impar : inteiro
+   // # exercicio 8
+   //idade: inteiro
+   // #exercicio 9
+      //valori: real
+      //operacao: inteiro
+   // #exercicio 10
+   //estado1, estado2: inteiro
+   //temp, sensacao: real
+
+   
+   
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+ //escreval ("Insira um numero")
+//leia (numero)
+
+//se (numero % 4 = 0)e(numero % 7 = 0)  entao
+    //escreval ("Seu numero eh divisivel por 4 e por 7")
+//senao
+     //escreval ("Seu numero NAO eh divisivel por 4 e por 7")
+//fimse
+
+//escreval ("Qual seu genero? M para mulher OU H para homem")
+//leia (sexo)
+//escreval ("Qual sua altura?")
+//leia (altura)
+    
+//se(sexo = "M")entao
+//peso_ideal <- (62.1 * altura) - 44.7
+    //escreval ("O seu peso ideal eh ", peso_ideal)
+//senao
+     //se (sexo = "H")entao
+      //peso_ideal <- (72.7 * altura) - 58
+      //escreval("O seu peso ideal eh",peso_ideal)
+//senao
+    //escreval ("Sexo invalido")
+    //fimse
+//fimse
+
+// exercicio 6
+
+//escreval ("Insira um numero")
+//leia (numero1)
+//escreval("Insira segundo numero")
+//leia (numero2)
+//escreval("Escolha uma das operacoes a seguir:")
+//escreval ("1) O primeiro numero elevado ao segundo numero")
+//escreval ("2) Raiz quadrada de cada un dos numeros")
+//escreval ("3) Raiz cubica de cada um dos numeros")
+//leia (operacao)
+//se (operacao = "1")entao
+   //escreval ("RESULTADO:", numero1 ^ numero2)
+//senao
+     //se (operacao = "2")entao
+        //escreval ("Raiz de numero 1", numero1, ":", raizq(numero1))
+        //escreval("Raiz de numero 2", numero2, ":", raizq(numero2))
+//senao
+     //se (operacao = "3")entao
+        //escreval ("Raiz cubica de numero 1", numero1, ":", (numero1 ^ (1/3)))
+        //escreval ("Raiz cubica de numero 2", numero2, ":", (numero2 ^ (1/3)))
+//senao
+     //escreval("Opcao invalida")
+     //fimse
+     //fimse
+//fimse
+
+// ## exercicio 7
+
+//escreval ("Insira um primeiro numero")
+//leia (numero1)
+//escreval ("Insira um segundo numero")
+//leia (numero2)
+//escreval ("Insira um terceiro numero")
+//leia (numero3)
+
+//par <- 0
+//impar <- 0
+
+//se (numero1 %2 = 0) entao
+   //par <- par + 1
+//senao
+     //impar <- impar + 1
+//fimse
+//se (numero2 %2 = 0) entao
+   //par <- par + 1
+//senao
+     //impar <- impar + 1
+//fimse
+//se (numero3 %2 = 0) entao
+   //par <- par + 1
+//senao
+     //impar <- impar + 1
+//fimse
+
+//escreval ("A quantidade de numeros pares eh", par," e a quantidade de numeros impares eh", impar)
+
+//# exercicio 8
+//escreval ("Insira sua idade")
+//leia (idade)
+
+//se ((idade >= 5) e (idade <= 7)) entao
+   //escreval ("Voce eh da categoria INFANTIL A")
+//fimse
+//se ((idade >= 8) e (idade <= 10)) entao
+        //escreval ("Voce eh da categoria INFANTIL B")
+//fimse
+//se ((idade >= 11) e (idade <= 13)) entao
+        //escreval ("Voce eh da categoria JUVENIL A")
+//fimse
+//se ((idade >= 14) e (idade <= 17)) entao
+        //escreval ("Voce eh da categoria JUVENIL B")
+//fimse
+//se ((idade >= 18)) entao
+        //escreval ("Voce eh da categoria ADULTO")
+//fimse
+//se (idade < 5)entao
+   //escreval ("Idade invalida")
+//fimse
+//# exercicio 9
+
+//escreval ("Insira o valor do produto")
+//leia (valori)
+//escreval("Escolha uma opcao de pagamento a seguir:")
+//escreval("1) À vista em dinheiro ou cheque, recebe 10% de desconto")
+//escreval("2) À vista no cartão de crédito, recebe 5% de desconto")
+//escreval("3) Em 2 vezes, preço normal de etiqueta sem juros")
+//escreval("4) Em 3 vezes, preço normal de etiqueta mais juros de 10%")
+//leia (operacao)
+
+//se (operacao = 1) entao
+     // escreval("Valor: ", valori * 0.90)
+   //senao
+      //se (operacao = 2) entao
+         //escreval("Valor: ", valori * 0.95)
+      //senao
+         //se (operacao = 3) entao
+            //escreval("Valor: ", valori)
+         //senao
+            //se (operacao = 4) entao
+               //escreval("Valor: ", valori * 1.10)
+            //senao
+               //escreval("Opcao invalida")
+            //fimse
+         //fimse
+      //fimse
+   //fimse
+// # exercicio 10
+//Além disso, a pedra pode ajudar a calcular a sensação térmica, sendo que se for primavera a
+//sensação térmica equivale a temperatura da pedra acrescida de 10%, caso seja inverno a sensação
+//térmica equivale a temperatura da pedra decrescida de 10%, caso seja verão deve-se acrescentar
+//20% e caso não se enquadre nestas situações a sensação térmica é a mesma da temperatura da
+//pedra.
+//Entradas:
+//1. Estado da pedra ('MOLHADA' ou 'SECA')
+//2. Estado da pedra ('QUENTE' ou 'FRIA')
+//3. Temperatura da pedra (real)
+//Saídas:
+//1. Estação ('PRIMAVERA', 'INVERNO', 'VERAO' ou 'OUTONO')
+//2. Sensação Térmica (real)
+
+//escreval("Insira o estado da pedra")
+//escreval("1) MOLHADA")
+//escreval("2) SECA")
+//leia(estado1)
+//escreval("Insira o segundo estado da pedra")
+//escreval("1) QUENTE")
+//escreval("2) FRIA")
+//leia (estado2)
+//escreval("Insira a temperatura da pedra")
+//leia (temp)
+//se (estado1 = 1) e (estado2 = 1) entao
+            //escreval ("A estacao atual eh primavera")
+            //sensacao <- temp * 1.10
+   //senao
+            //se (estado1 = 1) e (estado2 = 2) entao
+               //escreval ("A estacao atual eh inverno")
+               //sensacao <- temp * 0.90
+            //senao
+                 //se (estado1 = 2) e (estado2 = 1) entao
+                    //escreval("A estacao atual eh verao")
+                    //sensacao <- temp * 1.20
+                 //senao
+                      //se (estado1=2) e (estado2= 2) entao
+                           //escreval("A estacao eh outono")
+                           //sensacao <- temp
+                      //senao
+                           //escreval("Resposta Invalida")
+                           //fimse
+                      //fimse
+                 //fimse
+            //fimse
+//escreval ("A sensacao da temperatura eh:", sensacao)
